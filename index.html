@@ -109,6 +109,8 @@ ul.clean li{margin-bottom:.35em}
 .person .aff{color:var(--ink-2);font-size:.92rem;margin-bottom:.5em}
 
 /* Challenge band */
+.clink{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:3px}
+.clink:hover{text-decoration-color:currentColor}
 .challenge-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .notice{border-left:4px solid var(--accent);background:var(--surface);padding:14px 18px;border-radius:0 var(--radius) var(--radius) 0;margin:20px 0}
 
@@ -150,7 +152,7 @@ footer a{color:var(--neuro)}
 <!-- ========== HERO ========== -->
 <section class="hero" id="top">
   <div class="wrap">
-    <div class="eyebrow">IEEE ISBI 2027 Workshop &amp; Benchmark Challenge</div>
+    <div class="eyebrow">IEEE ISBI 2027 Workshop &amp; <a class="clink" href="challenge.html">Benchmark Challenge</a></div>
     <h1>TrustMedAI 2027</h1>
     <p class="sub">Multimodal and Trustworthy AI for Neurological and Cardiac Disorders</p>
     <div class="meta">
@@ -322,14 +324,14 @@ footer a{color:var(--neuro)}
     <p class="fine" style="margin:0 0 16px">11:59 pm US Eastern</p>
     <div class="table-scroll">
     <table class="table">
-      <thead><tr><th>Date</th><th>Workshop</th><th>Challenge</th></tr></thead>
+      <thead><tr><th>Date</th><th>Workshop</th><th><a class="clink" href="challenge.html#dates">Challenge</a></th></tr></thead>
       <tbody>
-        <tr><td class="t"><span class="tbd">TBD</span></td><td>Call for papers opens</td><td>Training data released</td></tr>
+        <tr><td class="t"><span class="tbd">TBD</span></td><td>Call for papers opens</td><td><a class="clink" href="challenge.html#dates">Training data released</a></td></tr>
         <tr><td class="t">26 Jan 2027</td><td>Paper submission</td><td>—</td></tr>
-        <tr><td class="t"><span class="tbd">TBD</span></td><td>Author notification</td><td>Test phase opens</td></tr>
-        <tr><td class="t">26 Feb 2027</td><td>—</td><td>Challenge paper</td></tr>
-        <tr><td class="t">1 Mar 2027</td><td>—</td><td>Challenge paper notification</td></tr>
-        <tr><td class="t">15 Mar 2027</td><td>Camera-ready <span class="tbd">confirm</span></td><td>Challenge final submission</td></tr>
+        <tr><td class="t"><span class="tbd">TBD</span></td><td>Author notification</td><td><a class="clink" href="challenge.html#dates">Test phase opens</a></td></tr>
+        <tr><td class="t">26 Feb 2027</td><td>—</td><td><a class="clink" href="challenge.html#dates">Challenge paper</a></td></tr>
+        <tr><td class="t">1 Mar 2027</td><td>—</td><td><a class="clink" href="challenge.html#dates">Challenge paper notification</a></td></tr>
+        <tr><td class="t">15 Mar 2027</td><td>Camera-ready <span class="tbd">confirm</span></td><td><a class="clink" href="challenge.html#dates">Challenge final submission</a></td></tr>
         <tr><td class="t">25–28 May 2027</td><td colspan="2">Workshop at ISBI 2027</td></tr>
       </tbody>
     </table>
@@ -351,7 +353,7 @@ footer a{color:var(--neuro)}
         <tr><td class="t">25 min</td><td><strong>Keynote 2</strong> <span class="tbd">speaker TBD</span></td></tr>
         <tr><td class="t">60 min</td><td><strong>Oral session</strong></td></tr>
         <tr><td class="t">45 min</td><td><strong>Poster session</strong></td></tr>
-        <tr><td class="t">30 min</td><td><strong>Challenge results</strong> <span class="tbd">optional</span></td></tr>
+        <tr><td class="t">30 min</td><td><strong><a class="clink" href="challenge.html#leaderboard">Challenge results</a></strong> <span class="tbd">optional</span></td></tr>
         <tr><td class="t">10 min</td><td><strong>Closing remarks</strong></td></tr>
       </tbody>
     </table>
@@ -380,8 +382,8 @@ footer a{color:var(--neuro)}
 <!-- ========== CHALLENGE ========== -->
 <section id="challenge">
   <div class="wrap">
-    <div class="eyebrow">Challenge</div>
-    <h2>TrustMedAI Challenge 2027</h2>
+    <div class="eyebrow"><a class="clink" href="challenge.html">Challenge</a></div>
+    <h2><a class="clink" href="challenge.html">TrustMedAI Challenge 2027</a></h2>
     <p class="lead">Scored on accuracy, calibration, robustness and fairness.</p>
     <div class="grid g3" style="margin-top:24px">
       <div class="card"><h3>Task</h3><span class="tbd">TBD</span></div>
